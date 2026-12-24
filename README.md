@@ -1,6 +1,6 @@
 # Link Cleaner — Strip Tracking Params
 
-**Share links without the trackers: one click removes `utm_*`, `fbclid`, `gclid` and 40+ other tracking parameters from the current page URL.**
+**Share links without the trackers: one click removes `utm_*`, `fbclid`, `gclid` and other tracking parameters (38 exact names + 6 prefixes defined) from the current page URL.**
 
 ![version](https://img.shields.io/badge/version-1.0.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![manifest](https://img.shields.io/badge/manifest-v3-orange)
 
@@ -14,7 +14,7 @@ Example: `https://example.com/page?utm_source=news&id=42&fbclid=ABC`
 becomes `https://example.com/page?id=42`
 
 ## Key Features
-- **40+ tracking parameters removed** — exact names (`fbclid`, `gclid`, `msclkid`, `mc_cid`, `igshid`, `yclid`, `spm`, `si`, …) plus prefixes (`utm_`, `hsa_`, `pk_`, `matomo_`, …)
+- **44 tracking definitions** — 38 exact names (`fbclid`, `gclid`, `msclkid`, `mc_cid`, `igshid`, `yclid`, `spm`, `si`, …) plus prefixes (`utm_`, `hsa_`, `pk_`, `matomo_`, …)
 - **Normal parameters are kept** — `id`, `q`, `page`, `v` and everything else stay untouched, and the `#hash` is preserved
 - **Shows what was removed** — the popup lists every stripped parameter name
 - **No network, no data collection** — permissions are only `activeTab` and `clipboardWrite`; all cleaning runs locally in `clean.js`
